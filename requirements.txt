@@ -1,0 +1,19 @@
+# FFC Detection Pipeline - Python dependencies
+# Pinned to the versions the pipeline and tests were actually run with
+# (Python 3.13.3, Windows 11, CPU only).
+
+# Pose estimation (Tasks API: PoseLandmarker; mp.solutions is NOT used)
+mediapipe==1.1.1
+
+# Video I/O and image evidence (cv2 5.0.0). Install only ONE OpenCV wheel.
+opencv-python-headless==5.0.0.93
+
+# Numerical
+numpy==2.3.1
+scipy==1.17.1
+
+# Diagnostic plots
+matplotlib==3.10.3
+
+# Testing
+pytest==8.3.4
